@@ -1,0 +1,63 @@
+name: fitcheck
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.10.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # State Management
+  provider: ^6.0.0
+  flutter_riverpod: ^2.4.0
+  
+  # Data Persistence
+  shared_preferences: ^2.2.2
+  
+  # UI & Animations
+  flutter_staggered_grid_view: ^0.7.0
+  lottie: ^2.7.0
+  google_fonts: ^6.1.0
+  
+  # Image Handling
+  image_picker: ^1.0.0
+  cached_network_image: ^3.3.0
+  
+  # HTTP & API
+  http: ^1.1.0
+  dio: ^5.3.0
+  
+  # Local Database
+  sqflite: ^2.3.0
+  path: ^1.9.0
+  
+  # Serialization
+  json_serializable: ^6.7.0
+  
+  # Dependency Injection
+  get_it: ^7.6.0
+  
+  # Functional Programming
+  dartz: ^0.10.1
+  
+  # Utilities
+  equatable: ^2.0.5
+  intl: ^0.19.0
+  uuid: ^4.0.0
+  crypto: ^3.0.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  build_runner: ^2.4.0
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/images/basket_empty.png
+    - assets/images/basket_full.png
